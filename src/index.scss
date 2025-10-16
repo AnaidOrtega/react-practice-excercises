@@ -1,0 +1,18 @@
+// Override default variables before the import
+$body-bg: #f1f1f1;
+
+// Import Bootstrap and its default variables
+@import "~bootstrap/scss/bootstrap.scss";
+
+p,
+h1,
+h2,
+h3,
+h4 {
+    margin: 0;
+}
+
+button {
+    background-color: #7f455e !important;
+    color: white !important;
+}

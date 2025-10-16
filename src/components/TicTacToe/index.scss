@@ -1,0 +1,32 @@
+.ttt-container {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    &__row {
+        gap: 20px;
+        display: flex;
+        justify-content: center;
+
+        &__cell {
+            width: 100px;
+            height: 100px;
+            padding: 10px;
+            display: flex;
+            cursor: pointer;
+            font-size: 30px;
+            color: #7f455e;
+            font-weight: bold;
+            align-items: center;
+            border-radius: 10px;
+            justify-content: center;
+            background-color: lightgrey;
+
+            &:hover {
+                background-color: grey;
+                color: #e4c5d2;
+            }
+        }
+    }
+}

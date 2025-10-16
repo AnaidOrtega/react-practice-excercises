@@ -1,0 +1,10 @@
+.scroll-container {
+  height: 300px;
+  overflow-y: scroll;
+  border: 5px solid grey;
+}
+
+.item {
+  border: 0.5px solid lightgray;
+  height: 30px;
+}
